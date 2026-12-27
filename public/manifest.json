@@ -1,0 +1,44 @@
+{
+    "manifest_version": 3,
+    "name": "__MSG_extensionName__",
+    "default_locale": "zh_CN",
+    "version": "1.0.0",
+    "description": "__MSG_extensionDescription__",
+    "homepage_url": "https://github.com/ddrpa/plain-tab",
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "action": {
+        "default_title": "__MSG_actionTitle__",
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "chrome_url_overrides": {
+        "newtab": "index.html"
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "plain-tab@ddrpa.cc",
+            "strict_min_version": "128.0"
+        }
+    },
+    "host_permissions": [
+        "https://cn.bing.com/*"
+    ],
+    "optional_host_permissions": [
+        "http://*/*",
+        "https://*/*"
+    ],
+    "permissions": [
+        "storage"
+    ]
+}

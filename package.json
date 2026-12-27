@@ -1,0 +1,22 @@
+{
+  "name": "plain-tab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "素页 (Plain Tab) — 简洁的自部署浏览器新标签页扩展",
+  "packageManager": "pnpm@12.6.0",
+  "main": "index.js",
+  "author": "yufan <yufan@live.com>",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/ddrpa/plain-tab",
+  "repository": "https://github.com/ddrpa/plain-tab",
+  "scripts": {
+    "build": "node index.js",
+    "build:chromium": "node index.js chromium",
+    "build:firefox": "node index.js firefox",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "pug": "^3.0.2",
+    "sass": "^1.80.0"
+  }
+}
